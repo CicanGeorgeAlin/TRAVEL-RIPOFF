@@ -67,3 +67,13 @@ body{background:radial-gradient(ellipse at 82% 13%,rgba(85,217,242,.12),transpar
 .calc-row output{font-weight:700}
 @media(max-width:720px){.choice-card{min-height:315px}.card-art{height:90px}.card-art svg{max-width:190px}}
 @media(hover:none){.choice-card:hover{transform:none;box-shadow:none}}
+
+/* Hero: make the comparison promise visible before the first scroll */
+.hero-proof{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.hero-proof span{display:inline-flex;align-items:center;gap:9px;padding:8px 11px;border:1px solid rgba(179,186,208,.2);border-radius:4px;background:rgba(255,255,255,.025);font:9px 'DM Mono',monospace;letter-spacing:.08em;color:#d4d9e8}
+.hero-proof b{color:var(--lime);font-weight:500}
+.hero:after{animation:orbit-glow 8s ease-in-out infinite alternate}
+@keyframes orbit-glow{from{transform:scale(.97) rotate(-5deg);opacity:.7}to{transform:scale(1.035) rotate(5deg);opacity:1}}
+.footer-contact-note{font-size:11px;color:#81899f}
+@media(max-width:720px){.hero:after{right:-22%;top:145px;width:62vw;opacity:.5}.hero:before{display:none}.hero-proof{gap:7px}.hero-proof span{font-size:8px;padding:7px 8px}}
+@media(prefers-reduced-motion:reduce){.hero:after{animation:none}}
